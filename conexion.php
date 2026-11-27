@@ -1,10 +1,10 @@
 
 <?php
 
-$servidor = "localhost";
-$usuario = "root";
-$password = "";
-$baseDatos = "inventario_almacenamiento";
+$servidor  = "sql208.infinityfree.com"; 
+$usuario   = "if0_43545982"; 
+$password  = "YyHPGNoG47PPI"; // La contraseña de infity
+$baseDatos = "if0_43545982_inventario";
 
 // Crear conexión
 $conexion = mysqli_connect(
