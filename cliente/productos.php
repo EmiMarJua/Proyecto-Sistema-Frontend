@@ -98,15 +98,7 @@ $mensaje = $_GET["mensaje"] ?? "";
                             Cantidad:
                         </label>
 
-                        <input
-                            type="number"
-                            id="cantidad_<?php echo $producto["id_producto"]; ?>"
-                            name="cantidad"
-                            min="1"
-                            max="<?php echo (int)$producto["stock"]; ?>"
-                            value="1"
-                            required
-                        >
+                        <input type="number" id="cantidad_<?php echo $producto["id_producto"]; ?>" name="cantidad" min="1" max="<?php echo (int)$producto["stock"]; ?>" value="1" required>
 
                         <button type="submit" class="boton">
                             Agregar al carrito
